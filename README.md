@@ -1,0 +1,1 @@
+This is a basic PHP project setup XAMPP for local development, with Git version control via GitHub.
